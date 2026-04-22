@@ -1,0 +1,5 @@
+Starting AI Validation:
+Partner: SENDER001
+Document: STD_ROUTE_TEST_001
+Type: ORDERS
+Message Length: 294 chars

@@ -1,0 +1,62 @@
+
+═══════════════════════════════════════════════════════════
+  AI-POWERED EDIFACT VALIDATION REPORT
+═══════════════════════════════════════════════════════════
+
+Document: STD_ROUTE_TEST_001
+Partner: SENDER001
+Validation Status: ⚠️ WARNINGS
+Quality Score: 🔔 72/100
+
+═══════════════════════════════════════════════════════════
+  VALIDATION RESULTS
+═══════════════════════════════════════════════════════════
+
+⚠️  WARNINGS (3):
+
+1. DTM - Date
+   Issue: Order date is set in the future (2026-04-22)
+   Suggestion: Verify the date is correct or use current/past date for realistic orders
+
+2. NAD - Party Identification
+   Issue: Missing detailed party information (name, address)
+   Suggestion: Include complete party details for better partner identification
+
+3. LIN - Product Code
+   Issue: Product code format may not follow standard conventions
+   Suggestion: Consider using standardized product codes (GTIN, EAN)
+
+ℹ️  INFORMATION (1):
+
+1. Missing optional segments that improve processing
+
+
+═══════════════════════════════════════════════════════════
+  RECOMMENDATIONS FOR IMPROVEMENT
+═══════════════════════════════════════════════════════════
+
+1. Add delivery date (DTM+2) for logistics planning
+
+2. Include buyer contact information (CTA segment)
+
+3. Add reference numbers (RFF segment) for order tracking
+
+4. Verify future date in DTM segment is intentional
+
+5. Consider adding delivery address (NAD+DP)
+
+
+═══════════════════════════════════════════════════════════
+  VALIDATION SUMMARY
+═══════════════════════════════════════════════════════════
+
+Overall Assessment: CONDITIONAL - Review warnings before processing
+
+Quality Score: 72/100
+- Structure: PASS
+- Business Logic: PASS
+- Data Quality: GOOD
+
+Powered by Claude AI (Anthropic Sonnet 4)
+Validation Engine Version: 1.0
+═══════════════════════════════════════════════════════════

@@ -1,0 +1,6 @@
+GLN,CompanyName,ContactEmail,Country,Status
+5412345000013,Acme Distribution,orders@acme.com,DE,ACTIVE
+5412345000020,Beta Logistics,b2b@beta.de,DE,ACTIVE
+5412345000037,Gamma Retail,edi@gamma.nl,NL,ACTIVE
+SENDER001,Legacy Partner One,legacy1@test.com,PT,ACTIVE
+SENDER002,Legacy Partner Two,legacy2@test.com,PT,ACTIVE

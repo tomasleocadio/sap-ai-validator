@@ -1,0 +1,6 @@
+Partner ID: SENDER001
+Receiver ID: RECEIVER001
+Message Type: ORDERS 96A
+Document Number: STD_ROUTE_TEST_001
+Control Number: 1
+Process ID: SENDER001_STD_ROUTE_TEST_001_1776882548227

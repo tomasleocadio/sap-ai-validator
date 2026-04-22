@@ -1,0 +1,33 @@
+# SAP CPI Project - Git Ignore
+
+# Backup files
+*.bak
+*.zip.bak
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Credentials and secrets
+credentials.txt
+secrets/
+*.key
+*.pem
+
+# Logs
+*.log
+logs/
+
+# Temporary test files
+test-output/
+temp/
+
+# Don't ignore iflow ZIPs
+!iflows/*.zip

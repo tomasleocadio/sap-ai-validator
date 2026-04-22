@@ -1,0 +1,4 @@
+Data Source: Data Store via Helper iFlows ✓
+Standard Partners CSV: 319 chars, 6 lines
+Premium Partners CSV: 295 chars, 5 lines
+Helper Endpoints Called: SUCCESS

@@ -1,0 +1,16 @@
+Partner Lookup Results:
+═══════════════════════════════════════
+GLN: SENDER001
+Tier: standard
+Company: Legacy Partner One
+Email: legacy1@test.com
+Country: PT
+SLA: 24 hours
+Status: ACTIVE
+Data Source: Data Store (via Helper iFlows) ✓
+═══════════════════════════════════════
+
+Partner Data Retrieved From:
+- Config_Get_Standard_Partners iFlow (HTTP GET)
+- Config_Get_Premium_Partners iFlow (HTTP GET)
+Both reading from Global Data Store: Partner_Registry

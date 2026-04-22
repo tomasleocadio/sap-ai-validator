@@ -1,0 +1,4 @@
+API Response Code: 200
+Validation Status: warnings
+Score: 72
+Issues Found: 4

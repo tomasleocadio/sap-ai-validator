@@ -1,0 +1,5 @@
+GLN,CompanyName,ContactEmail,Country,SLA_Hours,Status
+5412345000044,Premium Corp,integration@premium.com,BE,2,ACTIVE
+5412345000051,Elite Trading,b2b@elite.fr,FR,1,ACTIVE
+PREMIUM001,Premium Partner One,premium1@test.com,PT,2,ACTIVE
+PREMIUM002,Premium Partner Two,premium2@test.com,PT,2,ACTIVE
